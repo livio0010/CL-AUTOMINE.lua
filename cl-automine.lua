@@ -335,7 +335,7 @@ if not rock then
         showNotification("🚷 Player nearby in current zone! Switching zones...")
         currentZone = currentZone == "A" and "B" or "A"
         local target = currentZone == "A" and zoneA_center or zoneB_center
-        local flyTo = Vector3.new(target.X, -15, target.Z)
+        local flyTo = Vector3.new(target.X, 592, target.Z)
 
         repeat
             local dir = (flyTo - root.Position).Unit
@@ -352,7 +352,7 @@ if not rock then
     showNotification("🔄 Switching zones: No rocks found in Zone " .. currentZone)
     currentZone = currentZone == "A" and "B" or "A"
     local target = currentZone == "A" and zoneA_center or zoneB_center
-    local flyTo = Vector3.new(target.X, -15, target.Z)
+    local flyTo = Vector3.new(target.X, 592, target.Z)
 
     repeat
         local dir = (flyTo - root.Position).Unit
@@ -392,7 +392,7 @@ if isZoneOccupied(currentZoneCenter, scanRadius) then
 	showNotification("🚷 Player nearby! Switching to other zone...")
 	currentZone = currentZone == "A" and "B" or "A"
 	local target = currentZone == "A" and zoneA_center or zoneB_center
-	local flyTo = Vector3.new(target.X, -15, target.Z)
+	local flyTo = Vector3.new(target.X, 592, target.Z)
 
 	repeat
 		local dir = (flyTo - root.Position).Unit
