@@ -1,5 +1,13 @@
 -- CL Version
 -- ui libar
+
+local allowedUsername = "Hoppiieee"  
+
+if game.Players.LocalPlayer.Name ~= allowedUsername then
+    warn("This script is not allowed for this account.")
+    return -- stop the script completely
+end
+
 local UILibrary = loadstring(game:HttpGet("https://raw.githubusercontent.com/bloodball/-back-ups-for-libs/main/twink"))()
 local MainUI = UILibrary.Load("lionhearts economy fucker (made by ladiesman217)")
 local MinePage = MainUI.AddPage("Auto-Mine")
